@@ -3,7 +3,7 @@ import '../styles/Header.css';
 function Header() {
   return (
     <header>
-      A <i>lovely</i> headah!
+      <h1>Cissus</h1>
     </header>
   );
 }
