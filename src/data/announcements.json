@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Friday Prayer Night",
+    "date": "2026-07-03",
+    "text": "Join us for prayer and fellowship at 7 PM in the main hall."
+  },
+  {
+    "id": 2,
+    "title": "Youth Group Bible Study",
+    "date": "2026-07-05",
+    "text": "We’ll be studying the Book of John together at 6:30 PM. Snacks provided!"
+  },
+  {
+    "id": 3,
+    "title": "Sunday Service Reminder",
+    "date": "2026-06-28",
+    "text": "Sunday service begins at 10 AM. Arrive a few minutes early for worship."
+  },
+  {
+    "id": 4,
+    "title": "Worship Practice",
+    "date": "2026-07-01",
+    "text": "Band rehearsal at 5:30 PM for all worship team members."
+  },
+  {
+    "id": 5,
+    "title": "Community Outreach Day",
+    "date": "2026-07-12",
+    "text": "We will be serving at the local shelter. Meet at the church at 9 AM."
+  },
+  {
+    "id": 6,
+    "title": "Midweek Prayer Gathering",
+    "date": "2026-07-08",
+    "text": "A quiet evening of prayer and reflection starting at 7 PM."
+  },
+  {
+    "id": 7,
+    "title": "Guest Speaker Announcement",
+    "date": "2026-07-20",
+    "text": "We are excited to welcome a guest speaker for Sunday service!"
+  },
+  {
+    "id": 8,
+    "title": "No Youth Meeting This Week",
+    "date": "2026-07-10",
+    "text": "Youth group is canceled this week due to church maintenance work."
+  },
+  {
+    "id": 9,
+    "title": "Fasting & Prayer Week",
+    "date": "2026-07-14",
+    "text": "Join us in a week of fasting and focused prayer for the community."
+  },
+  {
+    "id": 10,
+    "title": "Church Picnic Signup",
+    "date": "2026-07-18",
+    "text": "Sign up in the lobby to join our summer church picnic!"
+  }
+]
