@@ -1,11 +1,26 @@
 import '../styles/Gallery.css';
 import data from '../data/gallery.json';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 function Gallery() {
   const [selectedImageId, setSelectedImageId] = useState(null);
+  const dialogRef = useRef(null);
 
   const selectedImage = data.find((image) => image.id === selectedImageId);
+
+  useEffect(() => {
+    const dialog = dialogRef.current;
+
+    if (!dialog) return;
+
+    if (selectedImage && !dialog.open) {
+      dialog.showModal();
+    }
+
+    if (!selectedImage && dialog.open) {
+      dialog.close();
+    }
+  }, [selectedImage]);
 
   function openModal(imageId) {
     setSelectedImageId(imageId);
@@ -17,18 +32,23 @@ function Gallery() {
 
   return (
     <section className='gallery'>
-      {selectedImage && (
-        <dialog className='image-modal' open onClick={closeModal}>
-          <figure className='modal-figure'>
+      <dialog ref={dialogRef} className='image-modal' onClick={closeModal}>
+        {selectedImage && (
+          <figure className='modal-figure' onClick={(e) => e.stopPropagation()}>
+            <button type='button' onClick={closeModal}>
+              Close
+            </button>
+
             <img
               className='modal-image'
               src={selectedImage.src}
               alt={selectedImage.alt}
             />
+
             <figcaption>{selectedImage.description}</figcaption>
           </figure>
-        </dialog>
-      )}
+        )}
+      </dialog>
 
       {data.map((image) => (
         <button
