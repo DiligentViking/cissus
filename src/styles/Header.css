@@ -22,18 +22,44 @@
   font-size: clamp(1.1rem, 3vw, 1.45rem);
   font-weight: 900;
   letter-spacing: -0.06em;
-  text-transform: uppercase;
+  /* text-transform: uppercase; */
 }
 
-.site-logo::before {
-  content: '';
-  width: 0.9rem;
-  height: 0.9rem;
-  border-radius: 50%;
-  background: var(--color-accent);
-  box-shadow:
-    0 0 0 0.35rem rgba(255, 90, 31, 0.14),
-    0 0 1.75rem rgba(255, 90, 31, 0.55);
+.logo-frame {
+  width: 3rem;
+  height: 3rem;
+  overflow: visible;
+}
+
+.logo-frame-rect {
+  fill: none;
+  stroke: url('#logo-frame-gradient');
+  stroke-width: 12;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+
+  /*
+    pathLength="400" makes each side act like 100 units.
+    This means:
+    - 55 unit visible dash
+    - 45 unit hidden gap
+    repeated 4 times around the rectangle.
+  */
+  stroke-dasharray: 45 55;
+
+  /*
+    Moves each dash toward the center of each side,
+    instead of starting right at a corner.
+  */
+  stroke-dashoffset: -26.5;
+}
+
+.logo-frame-letter {
+  fill: url('#logo-frame-gradient');
+  font-size: 4rem;
+  font-weight: 950;
+  letter-spacing: -0.12em;
+  transform: translate(-5px);
 }
 
 .site-nav {

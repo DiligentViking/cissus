@@ -1,23 +1,23 @@
 Todo:
 
--Make header logo (and cool anim on hover)
--Make right side have nav links
+- Make header logo (and cool anim on hover)
+# Make right side have nav links
 
--Make hero a lot smaller
--Rename Revy to Revii
--Make more styles of the picture
+- Make hero a lot smaller
+- Rename Revy to Revii
+- Make more styles of the picture
 
--Make announcements and gallery bullet point decorations thinner
--Give each of them a kicker line
+- Make announcements and gallery bullet point decorations thinner
+- Give each of them a kicker line
 
--Make announcements auto scrolling and scroll-drag, use a library.
+- Make announcements auto scrolling and scroll-drag, use a library.
 
--Give close button a smooth transition.
--Have the grid be at least two columns on mobile, see below.
+- Give close button a smooth transition.
+- Have the grid be at least two columns on mobile, see below.
 
--Make sure everything looks good on mobile!!
+- Make sure everything looks good on mobile!!
 
 
--Potentially:
--Do something about that orange dot on hero, perhaps more orange dots throughout app
--Get some api that makes clicking on announcement card actually do something.
+- Potentially:
+- Do something about that orange dot on hero, perhaps more orange dots throughout app
+- Get some api that makes clicking on announcement card actually do something.
