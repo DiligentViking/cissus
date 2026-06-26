@@ -8,12 +8,25 @@
 
 :root {
   font-family:
-    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
-    "Segoe UI", sans-serif;
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
   color: #182033;
   background:
-    radial-gradient(circle at top left, rgba(255, 122, 0, 0.2), transparent 28rem),
-    radial-gradient(circle at 85% 5%, rgba(39, 67, 255, 0.14), transparent 26rem),
+    radial-gradient(
+      circle at top left,
+      rgba(255, 122, 0, 0.2),
+      transparent 28rem
+    ),
+    radial-gradient(
+      circle at 85% 5%,
+      rgba(39, 67, 255, 0.14),
+      transparent 26rem
+    ),
     linear-gradient(135deg, #fff8ef 0%, #f7f4ee 42%, #edf2ff 100%);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -27,6 +40,10 @@
   --color-blue: #243cff;
   --shadow-card: 0 1.5rem 4rem rgba(22, 28, 45, 0.12);
   --shadow-tight: 0 0.75rem 2rem rgba(22, 28, 45, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -71,6 +88,11 @@ img {
   margin: 0 auto;
   padding: 1.25rem 0 5rem;
   position: relative;
+}
+
+.announcements-section,
+.gallery-section {
+  scroll-margin-top: 7rem;
 }
 
 .section-heading {

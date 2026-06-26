@@ -31,7 +31,7 @@ function Gallery() {
   }
 
   return (
-    <section className='gallery-section'>
+    <section className='gallery-section' id='gallery'>
       <h2 className='section-heading'>Gallery</h2>
       <dialog ref={dialogRef} className='image-modal' onClick={closeModal}>
         {selectedImage && (
