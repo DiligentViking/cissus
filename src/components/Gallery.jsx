@@ -31,12 +31,12 @@ function Gallery() {
   }
 
   return (
-    <section>
-      <h2>Gallery</h2>
+    <section className='gallery-section' id='gallery'>
+      <h2 className='section-heading'>Gallery</h2>
       <dialog ref={dialogRef} className='image-modal' onClick={closeModal}>
         {selectedImage && (
           <figure className='modal-figure' onClick={(e) => e.stopPropagation()}>
-            <button type='button' onClick={closeModal}>
+            <button className='modal-close' type='button' onClick={closeModal}>
               Close
             </button>
 
@@ -46,7 +46,9 @@ function Gallery() {
               alt={selectedImage.alt}
             />
 
-            <figcaption>{selectedImage.description}</figcaption>
+            <figcaption className='modal-caption'>
+              {selectedImage.description}
+            </figcaption>
           </figure>
         )}
       </dialog>
