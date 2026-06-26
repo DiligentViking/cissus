@@ -31,7 +31,8 @@ function Gallery() {
   }
 
   return (
-    <section className='gallery'>
+    <section>
+      <h2>Gallery</h2>
       <dialog ref={dialogRef} className='image-modal' onClick={closeModal}>
         {selectedImage && (
           <figure className='modal-figure' onClick={(e) => e.stopPropagation()}>
@@ -50,16 +51,18 @@ function Gallery() {
         )}
       </dialog>
 
-      {data.map((image) => (
-        <button
-          className='gallery-item'
-          type='button'
-          onClick={() => openModal(image.id)}
-          key={image.id}
-        >
-          <img className='gallery-image' src={image.src} alt={image.alt} />
-        </button>
-      ))}
+      <div className='gallery'>
+        {data.map((image) => (
+          <button
+            className='gallery-item'
+            type='button'
+            onClick={() => openModal(image.id)}
+            key={image.id}
+          >
+            <img className='gallery-image' src={image.src} alt={image.alt} />
+          </button>
+        ))}
+      </div>
     </section>
   );
 }
