@@ -3,47 +3,42 @@ import data from '../data/gallery.json';
 import { useState } from 'react';
 
 function Gallery() {
-  const [imageModalId, setImageModalId] = useState(null);
+  const [selectedImageId, setSelectedImageId] = useState(null);
 
-  function handleImageClick(imageId) {
-    setImageModalId(imageId);
+  const selectedImage = data.find((image) => image.id === selectedImageId);
+
+  function openModal(imageId) {
+    setSelectedImageId(imageId);
   }
 
-  function handleModalClick() {
-    setImageModalId(null);
+  function closeModal() {
+    setSelectedImageId(null);
   }
 
   return (
     <section className='gallery'>
-      {(() => {
-        if (imageModalId === null) return;
-        const imgData = data.find((v) => v.id === imageModalId);
-        return (
-          <dialog
-            className='image-modal'
-            open={imageModalId}
-            onClick={handleModalClick}
-          >
-            <figure className='modal-figure'>
-              <img
-                className='modal-image'
-                src={imgData.src}
-                alt={imgData.alt}
-              />
-              <figcaption>{imgData.description}</figcaption>
-            </figure>
-          </dialog>
-        );
-      })()}
+      {selectedImage && (
+        <dialog className='image-modal' open onClick={closeModal}>
+          <figure className='modal-figure'>
+            <img
+              className='modal-image'
+              src={selectedImage.src}
+              alt={selectedImage.alt}
+            />
+            <figcaption>{selectedImage.description}</figcaption>
+          </figure>
+        </dialog>
+      )}
 
-      {data.map((imgData) => (
-        <div
+      {data.map((image) => (
+        <button
           className='gallery-item'
-          onClick={() => handleImageClick(imgData.id)}
-          key={imgData.id}
+          type='button'
+          onClick={() => openModal(image.id)}
+          key={image.id}
         >
-          <img className='gallery-image' src={imgData.src} alt={imgData.alt} />
-        </div>
+          <img className='gallery-image' src={image.src} alt={image.alt} />
+        </button>
       ))}
     </section>
   );
