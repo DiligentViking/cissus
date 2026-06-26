@@ -14,6 +14,7 @@ Todo:
 
 - Give close button a smooth transition.
 - Have the grid be at least two columns on mobile, see below.
+- Make the modal appearing have good animation
 
 - Make sure everything looks good on mobile!!
 
@@ -21,3 +22,4 @@ Todo:
 - Potentially:
 - Do something about that orange dot on hero, perhaps more orange dots throughout app
 - Get some api that makes clicking on announcement card actually do something.
+- Have something else instead of the grid. (or maybe orange pulses flowing through it?)
