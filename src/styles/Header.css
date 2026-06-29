@@ -24,15 +24,15 @@
   letter-spacing: -0.06em;
 }
 
-.logo-frame {
+.logo {
   width: 3rem;
   height: 3rem;
   overflow: visible;
 }
 
-.logo-frame-rect {
+.logo-rect {
   fill: none;
-  stroke: url('#logo-frame-gradient');
+  stroke: url('#logo-gradient');
   stroke-width: 12;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -58,14 +58,14 @@
   cursor: pointer;
 }
 
-.site-logo:hover .logo-frame-rect,
-.site-logo:focus-within .logo-frame-rect {
+.site-logo:hover .logo-rect,
+.site-logo:focus-within .logo-rect {
   /* stroke-dashoffset: -126.5; */
   stroke-dashoffset: -80;
 }
 
-.logo-frame-letter {
-  fill: url('#logo-frame-gradient');
+.logo-letter {
+  fill: url('#logo-gradient');
   font-size: 4rem;
   font-weight: 950;
   letter-spacing: -0.12em;

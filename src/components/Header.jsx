@@ -1,10 +1,10 @@
 import '../styles/Header.css';
 
-function LogoFrame() {
+function Logo() {
   return (
-    <svg className='logo-frame' viewBox='0 0 120 120' aria-hidden='true'>
+    <svg className='logo' viewBox='0 0 120 120' aria-hidden='true'>
       <defs>
-        <linearGradient id='logo-frame-gradient' x1='0' y1='0' x2='1' y2='1'>
+        <linearGradient id='logo-gradient' x1='0' y1='0' x2='1' y2='1'>
           <stop offset='0%' stopColor='#ff5a1f' />
           <stop offset='50%' stopColor='#8b5cf6' />
           <stop offset='100%' stopColor='#243cff' />
@@ -12,7 +12,7 @@ function LogoFrame() {
       </defs>
 
       <rect
-        className='logo-frame-rect'
+        className='logo-rect'
         x='16'
         y='16'
         width='88'
@@ -21,7 +21,7 @@ function LogoFrame() {
       />
 
       <text
-        className='logo-frame-letter'
+        className='logo-letter'
         x='60'
         y='65'
         textAnchor='middle'
@@ -37,7 +37,7 @@ function Header() {
   return (
     <header className='site-header'>
       <h1 className='site-logo'>
-        <LogoFrame />
+        <Logo />
         Cissus
       </h1>
 

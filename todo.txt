@@ -9,7 +9,11 @@ Todo:
 - Get some api that makes clicking on announcement card actually do something. [or see above]
 - For background, have something else instead of the grid. (or maybe orange pulses flowing through it?)
 - Maybe box-shadow on those gallery image cards.
+- You can also use the rotating gradient bar box as spinners
 
 
 NOTES:
+*Of course, this site is not actually what it is supposed to be until:
+ 1.The real content is put in.
+ 2.We get a real domain name.
 *The current backend strategy is c simply gives me what I need to update, then I manually update and push.  We will eventually have a real backend, but c doesn't really need it right now she's prob not gonna work on this for a little while, and in the meantime I will have hopefully learned databases by then and then will be ready to practice my skills.
