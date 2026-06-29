@@ -6,19 +6,25 @@ Todo:
 # Make hero a lot smaller
 - Make more styles of the picture
 
-- Make announcements and gallery bullet point decorations thinner
+# Make announcements and gallery bullet point decorations thinner
 - Give each of them a kicker line
+- Put slightly more space below them
 
-- Make announcements auto scrolling and scroll-drag, use a library.
+- Make announcements auto scrolling and scroll-drag (use a library).
 
 - Give close button a smooth transition.
 - Have the grid be at least two columns on mobile, see below.
 - Make the modal appearing have good animation
 
 - Make sure everything looks good on mobile!!
+- Tweak mobile spacing
 
 
 - Potentially:
 - Do something about that orange dot on hero, perhaps more orange dots throughout app
 - Get some api that makes clicking on announcement card actually do something.
 - Have something else instead of the grid. (or maybe orange pulses flowing through it?)
+
+
+NOTES:
+*The current backend strategy is c simply gives me what I need to update, then I manually update and push.  We will eventually have a real backend, but c doesn't really need it right now she's prob not gonna work on this for a little while, and in the meantime I will have hopefully learned databases by then and then will be ready to practice my skills.
