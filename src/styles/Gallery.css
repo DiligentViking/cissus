@@ -77,11 +77,109 @@
   border-radius: 1.5rem;
   background: #fff;
   box-shadow: 0 2rem 6rem rgba(0, 0, 0, 0.36);
+  opacity: 0;
+}
+
+.image-modal[open] {
+  animation: modal-fade-in 240ms ease forwards;
 }
 
 .image-modal::backdrop {
-  background: rgba(11, 16, 28, 0.72);
-  backdrop-filter: blur(8px);
+  background: rgba(11, 16, 28, 0);
+  backdrop-filter: blur(0);
+}
+
+.image-modal[open]::backdrop {
+  animation: modal-backdrop-fade-in 240ms ease forwards;
+}
+
+@keyframes modal-fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modal-backdrop-fade-in {
+  from {
+    background: rgba(11, 16, 28, 0);
+    backdrop-filter: blur(0);
+  }
+
+  to {
+    background: rgba(11, 16, 28, 0.72);
+    backdrop-filter: blur(8px);
+  }
+}
+
+.image-modal[open] .modal-image {
+  animation: modal-image-in 280ms ease 80ms both;
+}
+
+.image-modal[open] .modal-caption {
+  animation: modal-caption-in 280ms ease 180ms both;
+}
+
+@keyframes modal-image-in {
+  from {
+    opacity: 0;
+    transform: scale(1.025);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes modal-caption-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.35rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.image-modal[open].is-closing {
+  animation: modal-fade-out 180ms ease forwards;
+}
+
+.image-modal[open].is-closing::backdrop {
+  animation: modal-backdrop-fade-out 180ms ease forwards;
+}
+
+.image-modal[open].is-closing .modal-image,
+.image-modal[open].is-closing .modal-caption {
+  animation: none;
+}
+
+@keyframes modal-fade-out {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes modal-backdrop-fade-out {
+  from {
+    background: rgba(11, 16, 28, 0.72);
+    backdrop-filter: blur(8px);
+  }
+
+  to {
+    background: rgba(11, 16, 28, 0);
+    backdrop-filter: blur(0);
+  }
 }
 
 .modal-figure {
@@ -107,6 +205,7 @@
   font-weight: 900;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  transition: background-color 200ms ease;
 }
 
 .modal-close:hover,
@@ -145,5 +244,25 @@
   .image-modal {
     width: 94vw;
     border-radius: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .image-modal[open],
+  .image-modal[open]::backdrop,
+  .image-modal[open] .modal-image,
+  .image-modal[open] .modal-caption,
+  .image-modal[open].is-closing,
+  .image-modal[open].is-closing::backdrop {
+    animation: none;
+  }
+
+  .image-modal[open] {
+    opacity: 1;
+  }
+
+  .image-modal[open]::backdrop {
+    background: rgba(11, 16, 28, 0.72);
+    backdrop-filter: blur(8px);
   }
 }

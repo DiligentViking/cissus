@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 
 function Gallery() {
   const [selectedImageId, setSelectedImageId] = useState(null);
+  const [isClosing, setIsClosing] = useState(false);
   const dialogRef = useRef(null);
 
   const selectedImage = data.find((image) => image.id === selectedImageId);
@@ -16,24 +17,40 @@ function Gallery() {
     if (selectedImage && !dialog.open) {
       dialog.showModal();
     }
-
-    if (!selectedImage && dialog.open) {
-      dialog.close();
-    }
   }, [selectedImage]);
 
   function openModal(imageId) {
     setSelectedImageId(imageId);
+    setIsClosing(false);
   }
 
   function closeModal() {
+    setIsClosing(true);
+  }
+
+  function handleCloseAnimationEnd() {
+    if (!isClosing) return;
+
+    const dialog = dialogRef.current;
+
+    if (dialog?.open) {
+      dialog.close();
+    }
+
     setSelectedImageId(null);
+    setIsClosing(false);
   }
 
   return (
     <section className='gallery-section' id='gallery'>
       <h2 className='section-heading'>Gallery</h2>
-      <dialog ref={dialogRef} className='image-modal' onClick={closeModal}>
+
+      <dialog
+        ref={dialogRef}
+        className={`image-modal ${isClosing ? 'is-closing' : ''}`}
+        onClick={closeModal}
+        onAnimationEnd={handleCloseAnimationEnd}
+      >
         {selectedImage && (
           <figure className='modal-figure' onClick={(e) => e.stopPropagation()}>
             <button className='modal-close' type='button' onClick={closeModal}>
