@@ -1,3 +1,4 @@
+import revyImg from '../assets/revy-dog.jpg';
 import '../styles/Hero.css';
 
 const stats = [
@@ -9,11 +10,7 @@ const stats = [
 function Hero() {
   return (
     <section className='hero'>
-      <img
-        className='hero-image'
-        src='/src/assets/revy-dog.jpg'
-        alt='Revy smiling'
-      />
+      <img className='hero-image' src={revyImg} alt='Revy smiling' />
 
       <div className='hero-content'>
         <p className='hero-kicker'>Prayer • Community • Encouragement</p>
