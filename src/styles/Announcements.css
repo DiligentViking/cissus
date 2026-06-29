@@ -57,6 +57,7 @@
   overflow: hidden;
   margin: -2rem 0 -5rem 0rem;
   padding: 2rem 0 5rem 1rem;
+  user-select: none;
 }
 
 .announcements-track {
